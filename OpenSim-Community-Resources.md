@@ -6,7 +6,7 @@
 
 * [OpenSim mailing Lists](http://opensimulator.org/wiki/Mailing_Lists) - [opensim-dev](http://opensimulator.org/cgi-bin/mailman/listinfo/opensim-dev), [opensim-users](http://opensimulator.org/cgi-bin/mailman/listinfo/opensim-users)
 
-* Hypergrid Travellers: [HG Safari](https://hgsafari.blogspot.com/), [Hypergrid Adventurer's Club (https://becunningandfulloftricks.com/hypergrid-adventurers-club), Discord (Hypergrid Explorers &amp; Creators)
+* Hypergrid Travellers: [HG Safari](https://hgsafari.blogspot.com/), [Hypergrid Adventurer's Club](https://becunningandfulloftricks.com/hypergrid-adventurers-club), Discord (Hypergrid Explorers &amp; Creators)
 
 * Hypergrid Directories: [OpenSim Wiki - Grid List](http://opensimulator.org/wiki/Grid_List), [Hyperica Grid List](https://www.outworldz.com/hyperica/)
 
