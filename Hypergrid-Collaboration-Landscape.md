@@ -32,7 +32,7 @@ The hypergrid collaboration landscape is a complex web of interconnected element
 This is just a starting point. We invite you to explore these ideas, share your thoughts, and contribute to refining this collaborative landscape. Let's work together to make the hypergrid an even more vibrant and thriving ecosystem!
 
 ### HYPERLINK TODOs:
- 1. [ ] Real-time Communication Channels: gather hyperlinks leading to community-specific entry points
- 2. [ ] Ecosystem Issue Trackers: gather hyperlinks here leading to community-specific trackers
- 3. [ ] Open Source Repositories: gather hyperlinks here leading to community-specific open source repos
- 4. [ ] Community Project Meetings: gather hyperlinks here leading to community-specific meeting references
+ - [ ] [1] Real-time Communication Channels: gather hyperlinks leading to community-specific entry points
+ - [ ] [2] Ecosystem Issue Trackers: gather hyperlinks here leading to community-specific trackers
+ - [ ] [3] Open Source Repositories: gather hyperlinks here leading to community-specific open source repos
+ - [ ] [4] Community Project Meetings: gather hyperlinks here leading to community-specific meeting references
