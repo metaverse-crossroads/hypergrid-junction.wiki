@@ -8,6 +8,6 @@
 
 * Hypergrid Travellers: [HG Safari](https://hgsafari.blogspot.com/), [Hypergrid Adventurer's Club (https://becunningandfulloftricks.com/hypergrid-adventurers-club), Discord (Hypergrid Explorers &amp; Creators)
 
-* Hypergrid Directories: [OpenSim Wiki - Grid List](http://opensimulator.org/wiki/Grid_List]), [Hyperica Grid List(https://www.outworldz.com/hyperica/)
+* Hypergrid Directories: [OpenSim Wiki - Grid List](http://opensimulator.org/wiki/Grid_List), [Hyperica Grid List](https://www.outworldz.com/hyperica/)
 
 
