@@ -1,3 +1,7 @@
+* [OpenSimulator Web Site and Wiki](http://opensimulator.org/wiki/Main_Page)
+
+* [OpenSimulator Source Code](http://opensimulator.org/viewgit/?a=shortlog&p=opensim)
+
 * [Hypergrid Business - OpenSim Statistics](https://www.hypergridbusiness.com/statistics)
 
 * GitHub Organization - [Metaverse-Crossroads - Hypergrid Junction Repository](https://github.com/metaverse-crossroads/hypergrid-junction)
