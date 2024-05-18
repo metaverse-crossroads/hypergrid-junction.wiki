@@ -16,7 +16,7 @@ The hypergrid collaboration landscape is a complex web of interconnected element
 
 * **Real-time Communication Channels:** [1] Discord servers, IRC channels, in-world group messages, and mailing lists for ongoing discussions and quick updates.
 * **Ecosystem Issue Trackers:** [2] Individual bug reporting and tracking systems for specific projects like Firestorm's Jira, OpenSim's Mantis, etc.
-* **Open Source Repositories:** [3] Internal staging areas for developing and testing code changes before submission to upstream repositories (e.g., metaverse-crossroads/phoenix-firestorm).
+* **Open Source Repositories:** [3] Github and other Git repositories where open source projects are individually maintained.
 * **Community Project Meetings:** [4] Town Hall meetings or other gatherings specific to individual open-source projects.
 
 ## Collaboration in Action (Tentative Ideas)
