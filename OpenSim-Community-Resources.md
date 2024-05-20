@@ -8,7 +8,7 @@
 
 * Discord - [OpenSimulator Channel](https://discordapp.com/channels/647490258405163030/647490259252281376) [[Invite](https://discord.gg/9c9DnyH)]
 
-* [OpenSim mailing Lists](http://opensimulator.org/wiki/Mailing_Lists) - [opensim-dev](http://opensimulator.org/cgi-bin/mailman/listinfo/opensim-dev), [opensim-users](http://opensimulator.org/cgi-bin/mailman/listinfo/opensim-users)
+* [OpenSim Mailing Lists](http://opensimulator.org/wiki/Mailing_Lists) - [opensim-dev](http://opensimulator.org/cgi-bin/mailman/listinfo/opensim-dev), [opensim-users](http://opensimulator.org/cgi-bin/mailman/listinfo/opensim-users)
 
 * Hypergrid Travellers: [HG Safari](https://hgsafari.blogspot.com/), [Hypergrid Adventurer's Club](https://becunningandfulloftricks.com/hypergrid-adventurers-club), Discord (Hypergrid Explorers &amp; Creators)
 
