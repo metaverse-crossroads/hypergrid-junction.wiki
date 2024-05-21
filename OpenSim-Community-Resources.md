@@ -14,4 +14,12 @@
 
 * Hypergrid Directories: [OpenSim Wiki - Grid List](http://opensimulator.org/wiki/Grid_List), [Hyperica Grid List](https://www.outworldz.com/hyperica/)
 
+* [OpenSimulator Forks](http://opensimulator.org/wiki/Related_Software#OpenSimulator_Forks): 
+[Aurora](https://github.com/aurora-sim">) (development stopped in 2014),
+[DreamGrid](https://outworldz.com/Outworldz_installer/Grid/),
+[Halcyon](https://github.com/HalcyonGrid/halcyon),
+[Kitely](https://www.kitely.com/),
+[OpenSim-NGC](https://github.com/OpenSim-NGC/),
+[WhiteCore[(https://github.com/WhiteCoreSim)
+
 
