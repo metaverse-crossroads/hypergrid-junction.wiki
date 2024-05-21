@@ -20,6 +20,6 @@
 [Halcyon](https://github.com/HalcyonGrid/halcyon),
 [Kitely](https://www.kitely.com/),
 [OpenSim-NGC](https://github.com/OpenSim-NGC/),
-[WhiteCore[(https://github.com/WhiteCoreSim)
+[WhiteCore](https://github.com/WhiteCoreSim)
 
 
