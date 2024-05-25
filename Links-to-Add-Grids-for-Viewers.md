@@ -1,4 +1,4 @@
-Firestorm menu Preferences -&gt; OpenSim allows grids to be added just by entering their loginURI. This then asks the grid itself (which must be inline at the time) for other information as needed.
+Firestorm menu Preferences -&gt; OpenSim allows grids to be added just by entering their loginURI. This then asks the grid itself (which must be online at the time) for other information as needed.
 
 Firestorm also provides a way for any grid owner or user to provide a link which when clicked will automatically add the grid to the list to be used by Firestorm for grid selection:
 
